@@ -10,16 +10,16 @@
 	<!-- Include header here -->
 	<?php include "ccc_header.php"; ?>
 
-	<section class="banner">
+	<section class="banner banner-about">
 		<div class="container">
-			<h2>About Coast City Computers</h2>
+			<h2><span class="eyebrow">About</span> Coast City Computers</h2>
 			<p class="lead">Happy holidays from our team to yours.</p>
 		</div>
 	</section>
 
 	<main class="container">
 		<div class="about-layout">
-			<img src="store.jpg" width="380" height="253" alt="The Coast City Computers storefront">
+			<img src="store_new.jpg" width="1344" height="756" alt="Shoppers browsing laptops in the holiday-decorated Coast City Computers store while a staff member in a CCC shirt helps a customer">
 
 			<div class="about-text">
 				<p>
